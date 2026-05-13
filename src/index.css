@@ -1,0 +1,4 @@
+/* Ana CSS dosyası - tüm stilleri içe aktarır */
+@import './styles/theme.css';
+@import './styles/globals.css';
+@import './styles/animations.css';

@@ -1,0 +1,30 @@
+.image{
+    width: 180px;
+    height: 240px;
+}
+.card{
+    width: 200px;
+    height: 425px;
+    box-shadow: 1px 4px 3px lightgray;
+    border-radius: 10px;
+    margin: 15px;
+}
+.card:hover{
+    box-shadow: 1px 4px 3px rgb(37, 13, 13);
+    transition: all 0.5s;
+    cursor: pointer;
+}
+.detail-button{
+    border: none;
+    padding: 9.4px;
+    border-radius: 10px;
+    width: 98%;
+    background-color: rgb(232, 177, 110);
+    color: #fff;
+}
+.detail-button:hover{
+    cursor: pointer;
+    background-color: bisque;
+    border: 1.5px solid bisque;
+    transition: 0.5s;
+}
